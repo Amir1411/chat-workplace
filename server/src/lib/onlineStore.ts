@@ -1,6 +1,3 @@
-/**
- * Simple in-memory store (single server). For scaling use Redis.
- */
 export class OnlineStore {
   private userSockets = new Map<string, Set<string>>();
 
